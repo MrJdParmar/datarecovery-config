@@ -1,6 +1,6 @@
 {
   "ads": {
-    "ads_status": "off",
+    "ads_status": "on",
     "admob_ads": "on",
     "adx_ads": "off",
     "custom_ads": "off",
